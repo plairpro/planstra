@@ -1,11 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://planstra.ru/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://planstra.ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://planstra.pro/"/>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://planstra.ru/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://planstra.ru/"/><xhtml:link rel="alternate" hreflang="en" href="https://planstra.pro/"/></url>
+  <url><loc>https://planstra.ru/metodiki/</loc></url>
+  <url><loc>https://planstra.ru/metodiki/pestle-analiz.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/klyuchevye-faktory-uspekha.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/swot-analiz.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/proverka-swot.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/swot-matritsa.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/vyvody-swot.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/smart-tsel.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/imeyushchiesya-resursy.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/dostizhimye-resursy.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/plan-issledovaniya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/konyunktura-rynka.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/emkost-rynka.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/tsenovye-segmenty.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/yadro-tselevoy-auditorii.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/tipazhi-tselevoy-auditorii.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/trebovaniya-k-tsa.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/persona-klienta.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/romashka-situatsiy.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/sila-motiva.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/sila-auditorii.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/produktovyy-most.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/poisk-insayta.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/proverka-insayta.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/analiz-konkurentov.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/konkurentnaya-strategiya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/poisk-preimushchestva.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/sozdanie-preimushchestva.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/otsenka-utp.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/utp-protiv-konkurentov.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/drayvery-rynka.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/gipotezy-pozitsionirovaniya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/otsenka-pozitsionirovaniya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/karta-pozitsionirovaniya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/formulirovka-pozitsionirovaniya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/proverka-kommunikatsii.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/razrabotka-missii.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/karta-brenda.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/zakon-zhertvy.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/emotsionalnye-uzly.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/kanaly-vospriyatiya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/tochki-kontakta.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/dostavka-soobshcheniya.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/strategicheskaya-kanva.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/reshetka-errc.html</loc></url>
+  <url><loc>https://planstra.ru/metodiki/kratkiy-vyvod.html</loc></url>
 </urlset>
