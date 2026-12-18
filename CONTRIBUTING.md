@@ -9,7 +9,9 @@
 | Путь | Что это |
 |---|---|
 | `src/planstra-src.html` | **источник правды.** Здесь и только здесь правится код и тексты |
-| `src/build.py` | сборщик: делает обе версии |
+| `src/build.py` | сборщик: делает обе версии и русский справочник |
+| `src/build-guides.py` | страницы справочника, Markdown и sitemap |
+| `src/assets/guide.css` | оформление справочника |
 | `src/i18n/extract.py` | вытаскивает переводимые строки с точными позициями |
 | `src/i18n/en.json` | словарь: русская строка → английская |
 | `src/i18n/GLOSSARY.md` | правила перевода и таблица терминов |
@@ -33,11 +35,16 @@ python3 src/build.py            # → dist/ru/ и dist/en/
 
 ```bash
 # 3. русская версия
-cp dist/ru/index.html index.html && git add -A && git commit && git push
+cp dist/ru/index.html ../index.html
+cp -R dist/ru/metodiki ..
+cp dist/ru/llms.txt dist/ru/sitemap.xml dist/ru/robots.txt ..
+cd .. && python3 src/check-guides.py && git add -A && git commit && git push
 
 # 4. английская — в соседнем репозитории
 cp dist/en/index.html ../planstra-en/index.html
-cd ../planstra-en && git add -A && git commit && git push
+# Из корня planstra после русской публикации
+cp src/dist/en/index.html ../planstra-en/index.html
+cd ../planstra-en && git add index.html && git commit && git push
 ```
 
 ## Почему так, а не две копии файла
