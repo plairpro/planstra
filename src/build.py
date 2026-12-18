@@ -70,16 +70,17 @@ HEAD = """<!doctype html>
 <meta name="theme-color" content="#08090A">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:type" content="website">
+<meta property="og:url" content="{home}">
 <meta property="og:site_name" content="{site}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{ogdesc}">
-<meta property="og:image" content="og.png">
+<meta property="og:image" content="{home}og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{ogdesc}">
-<meta name="twitter:image" content="og.png">
+<meta name="twitter:image" content="{home}og.png">
 <title>{title}</title>
 <style>html,body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -194,6 +195,9 @@ def patch_locale_en(s):
     assert n2 == 1, f'ожидалась одна копия toLocaleString, найдено {n2}'
     s = s.replace('Math.round(x).toLocaleString("ru-RU")',
                   'Math.round(x).toLocaleString("en-US")', 1)
+    # The methodology library is currently published in Russian.
+    s = s.replace('href="/metodiki/', 'href="https://planstra.ru/metodiki/')
+    s = s.replace('aria-label="Разделы стратегии"', 'aria-label="Strategy sections"')
     return s
 
 
@@ -354,6 +358,10 @@ def build(lang):
         ROBOTS.format(home=L[lang]['home']))
     open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8').write(
         SITEMAP.format(home=L[lang]['home'], ru=L['ru']['home'], en=L['en']['home']))
+    if lang == 'ru':
+        import subprocess
+        subprocess.run(['python3', os.path.join(ROOT, 'build-guides.py'),
+                        '--output', out], check=True)
 
     left = len(re.findall(r'[А-Яа-яЁё]', html))
     print(f'  {lang}: {len(html):,} знаков, кириллицы осталось {left}')
